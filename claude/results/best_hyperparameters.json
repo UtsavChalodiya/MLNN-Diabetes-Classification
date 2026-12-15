@@ -1,0 +1,98 @@
+[
+  {
+    "split": "60/40",
+    "model": "RandomForest",
+    "params": {
+      "class_weight": "balanced",
+      "max_depth": 5,
+      "max_features": 0.5,
+      "min_samples_leaf": 1,
+      "min_samples_split": 6,
+      "n_estimators": 589
+    },
+    "cv_train_AUC": 0.9640255913792124,
+    "cv_val_AUC": 0.8315848099640473
+  },
+  {
+    "split": "60/40",
+    "model": "XGBoost",
+    "params": {
+      "colsample_bytree": 0.8721,
+      "gamma": 0.901,
+      "learning_rate": 0.0105,
+      "max_depth": 2,
+      "min_child_weight": 2,
+      "n_estimators": 314,
+      "reg_alpha": 0.0011,
+      "reg_lambda": 0.3399,
+      "scale_pos_weight": 1.8571,
+      "subsample": 0.7761
+    },
+    "cv_train_AUC": 0.9129220399618079,
+    "cv_val_AUC": 0.8286276964560862
+  },
+  {
+    "split": "70/30",
+    "model": "RandomForest",
+    "params": {
+      "class_weight": "balanced",
+      "max_depth": 5,
+      "max_features": 0.5,
+      "min_samples_leaf": 7,
+      "min_samples_split": 18,
+      "n_estimators": 151
+    },
+    "cv_train_AUC": 0.9228637903483541,
+    "cv_val_AUC": 0.8350965250965251
+  },
+  {
+    "split": "70/30",
+    "model": "XGBoost",
+    "params": {
+      "colsample_bytree": 0.6308,
+      "gamma": 0.5795,
+      "learning_rate": 0.0173,
+      "max_depth": 3,
+      "min_child_weight": 9,
+      "n_estimators": 183,
+      "reg_alpha": 0.0488,
+      "reg_lambda": 0.3182,
+      "scale_pos_weight": 1.8717,
+      "subsample": 0.957
+    },
+    "cv_train_AUC": 0.9090989773090443,
+    "cv_val_AUC": 0.8352651900020323
+  },
+  {
+    "split": "80/20",
+    "model": "RandomForest",
+    "params": {
+      "class_weight": "balanced",
+      "max_depth": 5,
+      "max_features": "sqrt",
+      "min_samples_leaf": 4,
+      "min_samples_split": 14,
+      "n_estimators": 259
+    },
+    "cv_train_AUC": 0.9306060876512987,
+    "cv_val_AUC": 0.8382724252491695
+  },
+  {
+    "split": "80/20",
+    "model": "XGBoost",
+    "params": {
+      "colsample_bytree": 0.8721,
+      "gamma": 0.901,
+      "learning_rate": 0.0105,
+      "max_depth": 2,
+      "min_child_weight": 2,
+      "n_estimators": 314,
+      "reg_alpha": 0.0011,
+      "reg_lambda": 0.3399,
+      "scale_pos_weight": 1.8692,
+      "subsample": 0.7761
+    },
+    "cv_train_AUC": 0.9017113869339045,
+    "cv_val_AUC": 0.8406949058693245
+  }
+]

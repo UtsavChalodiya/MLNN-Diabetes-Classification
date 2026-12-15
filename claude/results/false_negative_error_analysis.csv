@@ -1,0 +1,3 @@
+error_group,glucose,bmi,age,insulin_was_missing,prob
+False_Negative,113.385,31.213,31.333,0.467,0.304
+True_Positive,149.841,35.944,37.754,0.606,0.72

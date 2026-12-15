@@ -1,0 +1,7 @@
+split,model,AUC_gap(train-test),F1_gap(train-test),CV_AUC_gap(train-val),best_val_iteration,verdict
+60/40,RandomForest,0.14478133583022557,0.17483591677140065,0.13244078141516513,53,OVERFITTING (train much better than test/validation)
+60/40,XGBoost,0.08788794381378073,0.10420044215180546,0.08429434350572163,314,OVERFITTING (train much better than test/validation)
+70/30,RandomForest,0.08225208826516006,0.08201187565490742,0.08776726525182899,108,Mild overfitting (moderate train/test gap)
+70/30,XGBoost,0.07251890206138567,0.09553275796558658,0.07383378730701207,183,Mild overfitting (moderate train/test gap)
+80/20,RandomForest,0.11606914157147807,0.10376344086021505,0.09233366240212926,15,OVERFITTING (train much better than test/validation)
+80/20,XGBoost,0.08850726895119432,0.0641008403361345,0.06101648106458002,314,Mild overfitting (moderate train/test gap)

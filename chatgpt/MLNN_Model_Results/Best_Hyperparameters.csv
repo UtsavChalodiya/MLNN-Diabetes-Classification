@@ -1,0 +1,7 @@
+Model,Split,Best_Hyperparameters
+Random_Forest,60_40,"{""model__n_estimators"": 200, ""model__min_samples_split"": 15, ""model__min_samples_leaf"": 6, ""model__max_features"": ""sqrt"", ""model__max_depth"": null, ""model__class_weight"": ""balanced""}"
+XGBoost,60_40,"{""model__subsample"": 0.7, ""model__reg_lambda"": 2, ""model__n_estimators"": 100, ""model__min_child_weight"": 1, ""model__max_depth"": 4, ""model__learning_rate"": 0.03, ""model__gamma"": 0.3, ""model__colsample_bytree"": 0.7}"
+Random_Forest,70_30,"{""model__n_estimators"": 200, ""model__min_samples_split"": 15, ""model__min_samples_leaf"": 6, ""model__max_features"": ""sqrt"", ""model__max_depth"": null, ""model__class_weight"": ""balanced""}"
+XGBoost,70_30,"{""model__subsample"": 0.7, ""model__reg_lambda"": 10, ""model__n_estimators"": 500, ""model__min_child_weight"": 3, ""model__max_depth"": 5, ""model__learning_rate"": 0.01, ""model__gamma"": 0, ""model__colsample_bytree"": 0.7}"
+Random_Forest,80_20,"{""model__n_estimators"": 200, ""model__min_samples_split"": 5, ""model__min_samples_leaf"": 1, ""model__max_features"": ""sqrt"", ""model__max_depth"": 5, ""model__class_weight"": ""balanced""}"
+XGBoost,80_20,"{""model__subsample"": 0.7, ""model__reg_lambda"": 2, ""model__n_estimators"": 100, ""model__min_child_weight"": 1, ""model__max_depth"": 4, ""model__learning_rate"": 0.03, ""model__gamma"": 0.3, ""model__colsample_bytree"": 0.7}"
