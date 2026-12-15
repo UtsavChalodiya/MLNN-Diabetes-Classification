@@ -11,8 +11,11 @@ This repository contains two complete, reproducible machine learning workflows g
 ├── .gitignore
 ├── MLNN_Assignment_Report_Utsav_Chalodiya.pdf
 ├── MLNN_Assignment_Report_Utsav_Chalodiya.docx
-├── chatgpt/
+├── code/
 │   ├── chatgpt_diabetes_classification.ipynb  # Complete ChatGPT baseline + improved pipeline & error analysis
+│   ├── claude_diabetes_classification.ipynb   # Complete Claude baseline + improved pipeline & error analysis
+│   └── MLNN_assignment_data_2026A.xlsx        # Input dataset (placed next to notebooks so Run All works directly)
+├── chatgpt/
 │   ├── chatgpt chat.pdf                       # Full ChatGPT conversation export
 │   ├── MLNN_assignment_data_2026A.xlsx        # Input dataset
 │   ├── MLNN_PreSplit_Cleaned.xlsx             # Leakage-free pre-split dataset (NaNs preserved)
@@ -21,7 +24,6 @@ This repository contains two complete, reproducible machine learning workflows g
 │   ├── class_distribution.png / boxplots.png / correlation_heatmap.png / feature_correlation.png
 │   └── MLNN_Model_Results/                    # Trained .joblib models, CSV/XLSX metrics, and diagnostic plots
 └── claude/
-    ├── claude_diabetes_classification.ipynb   # Complete Claude baseline + improved pipeline & error analysis
     ├── claude chat.pdf                        # Full Claude conversation export
     ├── MLNN_assignment_data_2026A.xlsx        # Input dataset
     ├── diabetes_clean.csv                     # Pre-imputation EDA copy (NaNs preserved for unbiased EDA)
@@ -35,18 +37,15 @@ This repository contains two complete, reproducible machine learning workflows g
    ```bash
    pip install -r requirements.txt
    ```
-2. Run the **ChatGPT** workflow (from inside `chatgpt/`):
+2. Navigate to the `code/` folder (which contains both notebooks and `MLNN_assignment_data_2026A.xlsx`):
    ```bash
-   cd chatgpt
-   jupyter notebook chatgpt_diabetes_classification.ipynb
+   cd code
    ```
-   Execute **Run All** to reproduce all EDA plots, baseline & improved models across `60/40`, `70/30`, and `80/20` splits, convergence curves, ROC curves, feature importances, and false-negative error analysis.
-3. Run the **Claude** workflow (from inside `claude/`):
+3. Run either notebook (**Run All**) to reproduce all EDA plots, baseline & improved models across `60/40`, `70/30`, and `80/20` splits, convergence curves, ROC curves, feature importances, and false-negative error analysis:
    ```bash
-   cd claude
+   jupyter notebook chatgpt_diabetes_classification.ipynb
    jupyter notebook claude_diabetes_classification.ipynb
    ```
-   Execute **Run All** to reproduce all `eda_output/` and `results/plots/` outputs.
 
 ## Key Methodology Highlights
 
